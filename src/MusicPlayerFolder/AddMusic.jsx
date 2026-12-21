@@ -69,6 +69,7 @@ function App() {
         <button
           onClick={increaseVolume}
           className="volumeUp mr-[1rem] text-yellow-100  "
+          title="Volume up Button"
         >
           <FaPlus size={30} />
         </button>
