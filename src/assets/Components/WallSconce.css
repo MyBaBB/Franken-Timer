@@ -40,7 +40,7 @@
 }
 
 .flame {
-  width: 100px;
+   
   height: auto;
   animation: flickerGlow 1.35s infinite ease-in-out;
   transition:

@@ -42,7 +42,7 @@ const LeftWallSconce = () => {
         src={flameFrames[currentFrame]}
         alt={`Flame frame ${currentFrame + 1}`}
         loading="lazy"
-        className="flame scale-[200%] z-1 w-[200px] h-[200px]"
+        className="flame  z-1 w-[200px] h-[200px]"
         
       />
 </a>

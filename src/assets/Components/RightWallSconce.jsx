@@ -43,7 +43,7 @@ const RightWallSconce = () => {
         src={flameFrames[currentFrame]}
         alt={`Flame frame ${currentFrame + 1}`}
         loading="lazy"
-        className="flame scale-[200%] w-[200px] h-[200px]"
+        className="flame  w-[200px] h-[200px]"
       />
       </a>
     </div>
