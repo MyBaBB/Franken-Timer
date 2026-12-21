@@ -29,16 +29,14 @@ const MiddleWallSconce = () => {
       className="wall-sconce  m-auto   
           h-auto w-fit  hover:cursor-pointer "
     >
-      <img
-        onClick={PlayMiddleLookDoctor}
-        src={flameFrames[currentFrame]}
-        alt={`Flame frame ${currentFrame + 1}`}
-        loading="lazy"
-        className="flame  w-[120px] h-[120px]"
-        
-         
-       
-      />
+     <img
+  onClick={PlayMiddleLookDoctor}
+  src={flameFrames[currentFrame]}
+  alt={`Flame frame ${currentFrame + 1}`}
+  loading="eager"
+  fetchPriority="high"
+  className="flame w-[120px] h-[120px]"
+/>
     </div>
   );
 };
