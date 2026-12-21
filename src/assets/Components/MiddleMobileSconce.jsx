@@ -6,13 +6,10 @@ import Flame3 from "../Images/12-20-WallSconceGif-stage-3-Mobile.webp";
 import Flame4 from "../Images/12-20-WallSconceGif-stage-4-mobile.webp";
 import MiddleLookDoctor from "../SoundEffects/LookDoctor.mp3";
 
-
 function PlayMiddleLookDoctor() {
   const middleLookDoctor = new Audio(MiddleLookDoctor);
   middleLookDoctor.play();
 }
-
-
 
 const flameFrames = [Flame1, Flame2, Flame3, Flame4];
 
