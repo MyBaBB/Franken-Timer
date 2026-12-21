@@ -1,0 +1,85 @@
+###############################################
+# MIME TYPES
+###############################################
+AddType application/javascript .js
+AddType model/gltf-binary .glb
+AddType model/gltf+json .gltf
+AddType application/json .json
+
+###############################################
+# SPA ROUTING FOR VITE / REACT
+###############################################
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1) Never rewrite asset requests
+  RewriteCond %{REQUEST_URI} ^/assets/ [OR]
+  RewriteCond %{REQUEST_URI} \.(js|css|png|jpe?g|gif|svg|ico|webp|glb|gltf|json)$ [NC]
+  RewriteRule ^ - [L]
+
+  # 2) Don't rewrite index.html
+  RewriteRule ^index\.html$ - [L]
+
+  # 3) Preserve existing files and directories
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+
+  # 4) Route React SPA requests to index.html
+  RewriteRule . /index.html [L]
+</IfModule>
+
+###############################################
+# BROWSER CACHING
+###############################################
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # JavaScript and CSS
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+
+  # Images
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+
+  # 3D models
+  ExpiresByType model/gltf-binary "access plus 1 year"
+  ExpiresByType model/gltf+json "access plus 1 year"
+
+  # HTML
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+###############################################
+# CACHE CONTROL HEADERS
+###############################################
+<IfModule mod_headers.c>
+
+  # JavaScript and CSS
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # Images
+  <FilesMatch "\.(png|jpg|jpeg|gif|webp|svg)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # 3D models
+  <FilesMatch "\.(glb|gltf)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # HTML
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+
+  # JSON discovery files
+  <FilesMatch "\.json$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+</IfModule>

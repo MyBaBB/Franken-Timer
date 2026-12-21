@@ -1,0 +1,46 @@
+# FrankenTimer | BrainBuddys
+
+> FrankenTimer is a creative, interactive countdown website featuring seasonal celebrations, animated graphics, 3D visual effects, and custom web development.
+
+Website: https://frankentimer.brainbuddys.com/
+
+## About FrankenTimer
+
+FrankenTimer is an experimental web development project combining creative programming, interactive animations, holiday countdowns, and Frankenstein-inspired digital artwork.
+
+The website showcases custom React development, CSS animations, interactive 3D elements, and imaginative seasonal themes.
+
+## Features
+
+- Interactive holiday countdown timer
+- Seasonal and holiday-themed website updates
+- Frankenstein-inspired visual design
+- Animated 3D cube graphics
+- Interactive eyeball animations
+- Custom CSS effects and transitions
+- Creative digital artwork
+- Responsive web development
+
+## Technologies
+
+- React
+- Vite
+- JavaScript
+- CSS
+- 3D graphics and interactive animations
+
+## Project Highlights
+
+FrankenTimer demonstrates creative front-end development through experimental visual effects, interactive components, and customized seasonal experiences.
+
+The project combines artistic design with modern web technologies to create an interactive seasonal experience.
+
+## Pages
+
+- [FrankenTimer Homepage](https://frankentimer.brainbuddys.com/): Interactive countdown timer and seasonal 3D experience.
+
+## Developer
+
+FrankenTimer is a creative web development project by BrainBuddys.
+
+Website: https://brainbuddys.com/
