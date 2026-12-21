@@ -1,16 +1,11 @@
 import { useEffect, useState } from "react";
 import "./WallSconce.css";
-import Flame1 from "./WallSconceImages/WallSconce1.png";
-import Flame2 from "./WallSconceImages/WallSconce2.png";
-import Flame3 from "./WallSconceImages/WallSconce3.png";
-import Flame4 from "./WallSconceImages/WallSconce4.png";
+import Flame1 from "../Images/12-20-WallSconceGif-stage-1-Mobile.webp";
+import Flame2 from "../Images/12-20-WallSconceGif-stage-2-Mobile.webp";
+import Flame3 from "../Images/12-20-WallSconceGif-stage-3-Mobile.webp";
+import Flame4 from "../Images/12-20-WallSconceGif-stage-4-mobile.webp";
 import MiddleLookDoctor from "/LookDoctor.mp3";
-// import FlameStone2 from "./WallSconceImages/Flame-Stone-4.jpg";
-// import FlameStone3 from "./WallSconceImages/Flame-Stone-3.jpg";
-// import FlameStone4 from "./WallSconceImages/Flame-Stone-2.jpg";
-// import FlameStone5 from "./WallSconceImages/Flame-Stone-1.jpg";
-// import FlameStone6 from "./WallSconceImages/Flame-Stone-3.jpg";
-//
+
 
 function PlayMiddleLookDoctor() {
   const middleLookDoctor = new Audio(MiddleLookDoctor);
@@ -42,7 +37,9 @@ const MiddleWallSconce = () => {
         src={flameFrames[currentFrame]}
         alt={`Flame frame ${currentFrame + 1}`}
         loading="lazy"
-        className="flame "
+        className="flame  w-[120px] h-[120px]"
+        
+         
        
       />
     </div>

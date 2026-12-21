@@ -1,16 +1,11 @@
 import { useEffect, useState } from "react";
 import "./WallSconce.css";
-import Flame1 from "./WallSconceImages/WallSconce1.png";
-import Flame2 from "./WallSconceImages/WallSconce2.png";
-import Flame3 from "./WallSconceImages/WallSconce3.png";
-import Flame4 from "./WallSconceImages/WallSconce4.png";
+import Flame1 from "../Images/12-20-WallSconceGif-stage-1.webp";
+import Flame2 from "../Images/12-20-WallSconceGif-stage-1.webp";
+import Flame3 from "../Images/12-20-WallSconceGif-stage-1.webp";
+import Flame4 from "../Images/12-20-WallSconceGif-stage-1.webp";
 import LookDoctor from "/LookDoctor.mp3";
-// import FlameStone2 from "./WallSconceImages/Flame-Stone-4.jpg";
-// import FlameStone3 from "./WallSconceImages/Flame-Stone-3.jpg";
-// import FlameStone4 from "./WallSconceImages/Flame-Stone-2.jpg";
-// import FlameStone5 from "./WallSconceImages/Flame-Stone-1.jpg";
-// import FlameStone6 from "./WallSconceImages/Flame-Stone-3.jpg";
-//
+
 function PlayLookDoctor() {
   const lookingDoctor = new Audio(LookDoctor);
   lookingDoctor.play();
@@ -42,12 +37,13 @@ const RightWallSconce = () => {
             onClick={PlayLookDoctor}
             className="  topParagraphWrapper   
               font-Kingthings_Petrock"
+              aria-label="Link to Brett's Main Vein Page"
           >
       <img
         src={flameFrames[currentFrame]}
         alt={`Flame frame ${currentFrame + 1}`}
         loading="lazy"
-        className="flame scale-[200%] "
+        className="flame scale-[200%] w-[200px] h-[200px]"
       />
       </a>
     </div>
