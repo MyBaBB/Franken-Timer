@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "name": "FrankenTimer",
+  "description": "FrankenTimer is an interactive holiday countdown website featuring animated 3D visuals, creative seasonal themes, and a live countdown timer.",
+  "url": "https://frankentimer.brainbuddys.com/",
+  "entries": [
+    {
+      "name": "FrankenTimer Homepage",
+      "description": "Interactive seasonal countdown timer featuring holiday themes, animated visuals, and creative 3D experiences.",
+      "url": "https://frankentimer.brainbuddys.com/"
+    }
+  ]
+}
