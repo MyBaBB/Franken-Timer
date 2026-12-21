@@ -4,7 +4,7 @@ import Flame1 from "../Images/12-20-WallSconceGif-stage-1.webp";
 import Flame2 from "../Images/12-20-WallSconceGif-stage-2.webp";
 import Flame3 from "../Images/12-20-WallSconceGif-stage-3.webp";
 import Flame4 from "../Images/12-20-WallSconceGif-stage-4.webp";
-import WolfWhistle from "/PutCandleBack.mp3";
+import WolfWhistle from "../SoundEffects/PutCandleBack.mp3";
  
 function PlayWolfWhistle() {
   const DrumSolo = new Audio(WolfWhistle);

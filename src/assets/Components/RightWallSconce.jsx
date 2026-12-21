@@ -4,7 +4,7 @@ import Flame1 from "../Images/12-20-WallSconceGif-stage-1.webp";
 import Flame2 from "../Images/12-20-WallSconceGif-stage-1.webp";
 import Flame3 from "../Images/12-20-WallSconceGif-stage-1.webp";
 import Flame4 from "../Images/12-20-WallSconceGif-stage-1.webp";
-import LookDoctor from "/LookDoctor.mp3";
+import LookDoctor from "../SoundEffects/LookDoctor.mp3";
 
 function PlayLookDoctor() {
   const lookingDoctor = new Audio(LookDoctor);
