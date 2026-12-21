@@ -3,7 +3,7 @@
 @import "tailwindcss/utilities";
 
  :root {
-  background-image: url("/BackgroundBricks-4.webp");
+  /* background-image: url("/BackgroundBricks-4.webp"); */
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
