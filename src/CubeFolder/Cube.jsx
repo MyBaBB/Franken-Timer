@@ -1,7 +1,7 @@
 // eslint-disable-next-line no-unused-vars
 import React from "react";
 
-import WolfWhistle from "../assets/wolf-whistle.wav";
+import WolfWhistle from "../assets/SoundEffects/wolf-whistle.wav";
 
 import One from "../assets/Images/Frank1.webp";
 import Two from "../assets/Images/Frank2.webp";
