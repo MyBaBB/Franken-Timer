@@ -21,11 +21,12 @@ const Rewind = () => {
           target="_blank"
           rel="noopener noreferrer"
           onClick={GhostWooFunction}
+          aria-label="Go To Shark Page 3d Example Display"
         >
           <div
             className="dataToolTip81  font-Nosifer-Regular    "
             data-tool-tip="Portfolio Hub "
-            aria-label="Go to Brett's Portfolio Hub"
+        
           >
             <div
               className="forward relative bottom-[7.5rem] left-0 z-40 inline-flex text-green-500
@@ -41,11 +42,12 @@ const Rewind = () => {
           target="_blank"
           rel="noopener noreferrer"
           onClick={GhostWooFunction}
+          aria-label="Go to Brett's Home Page"
         >
           <div
             className="dataToolTip82 font-Nosifer-Regular  "
             data-tool-tip="My Home Page"
-            aria-label="Go to Brett's Home Page"
+            
           >
             <div
               className="rewind relative bottom-[7.5rem] right-0 z-40 inline-flex scale-x-[-1] text-green-500 

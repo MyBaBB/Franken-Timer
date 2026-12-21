@@ -81,12 +81,14 @@ function App() {
             </>
           ) : (
             <button onClick={play}>
-              <BiSolidVolumeMute size={30} color="#fef9c3 " />
+              <BiSolidVolumeMute size={30} color="#fef9c3 "
+              title="Mute Volume" />
             </button>
           )}
         </div>
         <div className="pauseButton  flex w-fit">
-          <button onClick={pause}>
+          <button onClick={pause}
+            title="Play Music Pause Indicator">
             {isPlaying ? (
               <HiPauseCircle size={30} color="#fef9c3 " />
             ) : (
@@ -98,7 +100,8 @@ function App() {
         <button
           onClick={decreaseVolume}
           className="volumeDown ml-[1rem] text-yellow-100 "
-        >
+          title="Turn Down Volume Button"
+           >
           <FaMinus size={30} />
         </button>
       </div>

@@ -1,13 +1,20 @@
 {
   "version": "1.0",
   "name": "FrankenTimer",
-  "description": "FrankenTimer is an interactive holiday countdown website featuring animated 3D visuals, creative seasonal themes, and a live countdown timer.",
-  "url": "https://frankentimer.brainbuddys.com/",
+  "description": "An interactive holiday countdown website featuring seasonal themes, 3D animations, and creative React development.",
   "entries": [
     {
-      "name": "FrankenTimer Homepage",
-      "description": "Interactive seasonal countdown timer featuring holiday themes, animated visuals, and creative 3D experiences.",
-      "url": "https://frankentimer.brainbuddys.com/"
+      "identifier": "urn:air:brainbuddys.com:frankentimer:countdown",
+      "displayName": "FrankenTimer Interactive Holiday Countdown",
+      "type": "application/ai-catalog+json",
+      "description": "FrankenTimer is an interactive holiday countdown website featuring seasonal celebrations, Frankenstein-inspired artwork, animated 3D graphics, interactive eyeballs, and creative web development using React and Vite.",
+      "url": "https://frankentimer.brainbuddys.com/",
+      "representativeQueries": [
+        "What is FrankenTimer by BrainBuddys?",
+        "Where can I find an interactive holiday countdown timer?",
+        "Show me a Frankenstein themed 3D countdown website",
+        "Creative React and Vite seasonal animation projects"
+      ]
     }
   ]
 }
