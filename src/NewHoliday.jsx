@@ -1,6 +1,6 @@
 // import { GiEvilMinion } from "react-icons/gi";
 import { PiHandPeaceThin } from "react-icons/pi";
-import LookDoctor from "/LookDoctor.mp3";
+import LookDoctor from "./assets/SoundEffects/LookDoctor.mp3";
 import "./NewHoliday.css";
 import "./TimerStyles.css";
 
