@@ -66,13 +66,15 @@ const Cube = () => {
                     style={{ "--i": 2 }}
                   >
                     <img
-                      className="Side 2"
-                      src={Two}
-                      alt="side 2"
-                      height={300}
-                      width={300}
-                      aria-label="Side 2 of the Cube is a Frankensteins Monster image"
-                    />
+                        className="Side 2"
+                        src={Two}
+                        alt="side 2"
+                        height={300}
+                        width={300}
+                        loading="eager"
+                        fetchPriority="high"
+                        aria-label="Side 2 of the Cube is a Frankensteins Monster image"
+                      />
                   </span>
 
                   <span
