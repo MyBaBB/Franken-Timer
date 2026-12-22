@@ -113,8 +113,7 @@ const Cube = () => {
                       alt="side4"
                       height={300}
                       width={300}
-                     fetchPriority="high"
-                        aria-label="Side 4 of the Cube is a Frankensteins Monster image"
+                      aria-label="Side 4 of the Cube is a Frankensteins Monster image"
                     />
                   </span>
 
