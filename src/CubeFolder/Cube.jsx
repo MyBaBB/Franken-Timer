@@ -1,139 +1,100 @@
-// eslint-disable-next-line no-unused-vars
-import React from "react";
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-import WolfWhistle from "../assets/SoundEffects/wolf-whistle.wav";
+    <!-- Canonical URL -->
+    <link
+      rel="canonical"
+      href="https://frankentimer.brainbuddys.com/"
+    />
 
-import One from "../assets/Images/Frank1.webp";
-import Two from "/Frank2.webp";
-import Three from "../assets/Images/Frank3.webp";
-import Four from "../assets/Images/Frank5.webp";
-import Top from "../assets/Images/top.webp";
+    <!-- LCP Image Preload -->
+    <link
+      rel="preload"
+      as="image"
+      href="/Frank2.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
 
-import "./Cube.css";
-function WolfWhistleFunction() {
-  const Wolf = new Audio(WolfWhistle);
-  Wolf.play();
-}
+    <!-- Google Site Verification -->
+    <meta
+      name="google-site-verification"
+      content="0nm9pxZd_zFa1XsJB2Mi4msS95V46ShscaTZBFTmHXM"
+    />
 
-const Cube = () => {
-  return (
-    <div>
-      <div className="container   ">
-        <br />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./favicon.png" />
 
-        <div className="m-0  px-4 py-3  sm:px-8  ">
-          <a
-            className="cubeLink "
-            href="https://fastcat.mybabb.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={WolfWhistleFunction}
-            title="Click to go to Mybabb.com"
-            aria-label="Click to go to Mybabb.com"
-          >
-            <div className="outerCubeDiv ">
+    <!-- Primary SEO -->
+    <title>FrankenTimer | Holiday Countdown Timer with Soul</title>
 
+    <meta
+      name="description"
+      content="It's alive! FrankenTimer celebrates seasonal and unusual holidays with a creative countdown timer, original artwork, and a fresh dose of human imagination."
+    />
 
-              <div className="cube">
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FrankenTimer" />
 
-                <div className="top">
+    <meta
+      property="og:url"
+      content="https://frankentimer.brainbuddys.com/"
+    />
 
-                  <img
-                    className="Top rotate-180"
-                    src={Top}
-                    alt="Top"
-                    height={300}
-                    width={300}
-                    aria-label="Top of Cube "
-                  />
-                </div>
-                <div className="boxSides">
-                  <span
-                    className="Side1 border-b-2 border-[#2dd760]"
-                    style={{ "--i": 1 }}
-                  >
-                    <img
-                      src={One}
-                      alt="side1"
-                      height={300}
-                      width={300}
-                      aria-label="Side 1 of the Cube is a Frankensteins Monster image"
-                    />
-                  </span>
+    <meta
+      property="og:title"
+      content="FrankenTimer | Holiday Countdown Timer with Soul"
+    />
 
-                  <span
-                    className="Side2 border-b-2 border-[#2dd760]"
-                    style={{ "--i": 2 }}
-                  >
-                    <img
-                        className="Side 2"
-                        src={Two}
-                        alt="side 2"
-                        height={300}
-                        width={300}
-                        loading="eager"
-                        fetchPriority="high"
-                        aria-label="Side 2 of the Cube is a Frankensteins Monster image"
-                      />
-                  </span>
+    <meta
+      property="og:description"
+      content="Every holiday deserves a little soul! FrankenTimer brings quirky celebrations and creative artwork to life."
+    />
 
-                  <span
-                    className="Side3 border-b-2 border-[#2dd760]"
-                    style={{ "--i": 3 }}
-                  >
-                    <img
-                      className="Side 3"
-                      src={Three}
-                      alt="side 3"
-                      height={300}
-                      width={300}
-                      aria-label="Side 3 of the Cube is a Frankensteins Monster image"
-                    />
-                  </span>
+    <meta
+      property="og:image"
+      content="https://images.brainbuddys.com/Frankentimer_OG/OG_Frank1200x630_Halloween.png"
+    />
 
-                  {/* <span
-                    className="Side3 border-b-2 border-[#2dd760]"
-                    style={{ "--i": 3 }}
-                  >
-                    <img
-                      src={Three}
-                      alt="side3"
-                      height={300}
-                      width={300}
-                      aria-label="Side 3 of the Cube is a Frankensteins Monster image"
-                    />
-                  </span> */}
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
 
-                  <span
-                    className="Side4 border-b-2 border-[#2dd760]"
-                    style={{ "--i": 4 }}
-                  >
-                    <img
-                      src={Four}
-                      alt="side4"
-                      height={300}
-                      width={300}
-                      aria-label="Side 4 of the Cube is a Frankensteins Monster image"
-                    />
-                  </span>
+    <meta
+      property="og:image:alt"
+      content="FrankenTimer Frankenstein-inspired holiday countdown artwork"
+    />
 
-                 
-                </div>
-              </div>
-            </div>
-          </a>
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
 
-          <p className="fixed bottom-0 right-5 z-50 whitespace-nowrap text-[#abdbee]">
-            <span className="text-[8px] text-[#abdbee]  sm:text-[10px] lg:text-sm">
-              &lt;&lt;&lt;&copy;
-              <span className="text-orange-400">Brett&apos;s</span>{" "}
-              <em>8-2023</em>&gt;&gt;&gt;
-            </span>
-          </p>
-        </div>
-      </div>
-    </div>
-  );
-};
+    <meta
+      name="twitter:title"
+      content="FrankenTimer | Holiday Countdown Timer with Soul"
+    />
 
-export default Cube;
+    <meta
+      name="twitter:description"
+      content="Every holiday deserves a little soul! FrankenTimer brings quirky celebrations and creative artwork to life."
+    />
+
+    <meta
+      name="twitter:image"
+      content="https://images.brainbuddys.com/Frankentimer_OG/OG_Frank1200x630_Halloween.png"
+    />
+
+    <meta
+      name="twitter:image:alt"
+      content="FrankenTimer Frankenstein-inspired holiday countdown artwork"
+    />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/main.jsx"></script>
+  </body>
+</html>
