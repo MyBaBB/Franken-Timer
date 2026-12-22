@@ -1,83 +1,88 @@
-import { useState, Suspense, useEffect, useRef } from "react";
+import { Suspense, useEffect, useRef } from "react";
 import * as THREE from "three";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { OrbitControls, Environment } from "@react-three/drei";
+
 import EyeBallCanvasLoader from "./EyeBallCanvasLoader.jsx";
- 
- 
+
 import "./Eyeball.css";
 
 function EyeFunction() {
-  const meshRef = useRef();
-  const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
+  const meshRef = useRef(null);
+  const mousePos = useRef({ x: 0, y: 0 });
 
-  //function to handle mouse movement
-  const handleMouseMove = (event) => {
-    setMousePos({
-      x: (event.clientX / window.innerWidth) * 2 - 1,
-      y: -(event.clientY / window.innerHeight) * 2 + 1,
-    });
-    if (event.type === "touchmove") {
-      const touch = event.touches[0];
-      setMousePos({
-        x: (touch.clientX / window.innerWidth) * 2 - 1,
-        y: -(touch.clientY / window.innerHeight) * 2 + 1,
-      });
-    } else {
-      setMousePos({
-        x: (event.clientX / window.innerWidth) * 2 - 1,
-        y: -(event.clientY / window.innerHeight) * 2 + 1,
-      });
-    }
-  };
+  const vectors = useRef({
+    cursor: new THREE.Vector3(),
+    pupil: new THREE.Vector3(0, 0, 1),
+    direction: new THREE.Vector3(),
+  });
 
   useEffect(() => {
+    const updateMousePosition = (clientX, clientY) => {
+      mousePos.current.x = (clientX / window.innerWidth) * 2 - 1;
+      mousePos.current.y = -(clientY / window.innerHeight) * 2 + 1;
+    };
+
+    const handleMouseMove = (event) => {
+      updateMousePosition(event.clientX, event.clientY);
+    };
+
+    const handleTouchMove = (event) => {
+      const touch = event.touches[0];
+
+      if (touch) {
+        updateMousePosition(touch.clientX, touch.clientY);
+      }
+    };
+
     window.addEventListener("mousemove", handleMouseMove);
-    window.addEventListener("touchmove", handleMouseMove);
+    window.addEventListener("touchmove", handleTouchMove, {
+      passive: true,
+    });
+
     return () => {
       window.removeEventListener("mousemove", handleMouseMove);
-      window.removeEventListener("touchmove", handleMouseMove);
+      window.removeEventListener("touchmove", handleTouchMove);
     };
   }, []);
 
   useFrame(() => {
-    const cursorPosition = new THREE.Vector3(
-      -mousePos.x * -0.3,
-      -mousePos.y * 0.5,
-      0,
+    if (!meshRef.current) return;
+
+    const { cursor, pupil, direction } = vectors.current;
+
+    cursor.set(
+      mousePos.current.x * 0.3,
+      -mousePos.current.y * 0.5,
+      0
     );
-    const pupilPosition = new THREE.Vector3(0, 0, 1);
-    const direction = new THREE.Vector3().subVectors(
-      cursorPosition,
-      pupilPosition,
-    );
+
+    direction.subVectors(cursor, pupil);
+
     meshRef.current.lookAt(direction);
   });
 
   return (
     <mesh ref={meshRef}>
-      
       <meshStandardMaterial color="blue" />
     </mesh>
   );
 }
+
 function Scene() {
   return (
-    <div className="canvasWrapper ">
+    <div className="canvasWrapper">
       <Canvas>
         <ambientLight intensity={2.5} />
         <pointLight position={[0, 0, 0.1]} />
-        <OrbitControls enabled={false} enableZoom={false} />
-        <Suspense fallback={EyeBallCanvasLoader}>
+
+        <Suspense fallback={<EyeBallCanvasLoader />}>
           <EyeFunction />
         </Suspense>
       </Canvas>
     </div>
   );
 }
+
 export default function App() {
   return <Scene />;
 }
-
-Environment.presets;
-// city, park, matcap, warehouse, apartment, forest, stadium, sunset, night, dawn, dusk
