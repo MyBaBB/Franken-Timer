@@ -4,8 +4,6 @@ import LookDoctor from "./assets/SoundEffects/LookDoctor.mp3";
 import "./NewHoliday.css";
 import "./TimerStyles.css";
 
-
-
 function PlayLookDoctor() {
   const DrumSolo2 = new Audio(LookDoctor);
   DrumSolo2.play();
@@ -40,12 +38,12 @@ const NewHoliday = () => {
 
                 
                      
-                        <u className="decoration-[#fae0b9cd]">Merry</u>&nbsp;
+                        <u className="decoration-[#fae0b9cd]">New</u>&nbsp;
                          <span className="inline-block text-[#fae0b9] text-lg sm:text-xl md:text-2xl lg:text-4xl ">
                           <PiHandPeaceThin />
                        </span>
                           &nbsp;
-                          <u className="decoration-[#fae0b9]">Christmas</u>
+                          <u className="decoration-[#fae0b9]">Year</u>
                      
                  
                  

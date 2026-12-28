@@ -3,11 +3,11 @@ import React from "react";
 
 import WolfWhistle from "../assets/SoundEffects/wolf-whistle.wav";
 
-import One from "../assets/Images/Frank1.webp";
-import Two from "/Frank2.webp";
-import Three from "../assets/Images/Frank3.webp";
-import Four from "../assets/Images/Frank5.webp";
-import Top from "../assets/Images/top.webp";
+import One from "../assets/Images/01Frank.webp";
+import Two from "/02Frank300.webp";
+import Three from "../assets/Images/03Frank300.webp";
+import Four from "../assets/Images/04Frank300.webp";
+import Top from "../assets/Images/05Top300.webp";
 
 import "./Cube.css";
 function WolfWhistleFunction() {
