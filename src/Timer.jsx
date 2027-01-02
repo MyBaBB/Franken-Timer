@@ -1,13 +1,13 @@
 // eslint-disable-next-line no-unused-vars
 import React, { useEffect } from "react";
-import { FaGlassCheers } from "react-icons/fa";
+import { GiNautilusShell } from "react-icons/gi";
 import { createRoot } from "react-dom/client";
 import "./TimerStyles.css";
 
 const Timer = () => {
   useEffect(() => {
     const countDownDate = new Date(
-      "January 1, 2027 00:00:00 PST"
+      "February 7, 2027 00:00:00 PST"
     ).getTime();
 
     const x = setInterval(() => {
@@ -47,9 +47,9 @@ const Timer = () => {
 
         demo.innerHTML = `
           <span>
-            <span class="timerStylesFinished1"></span>
+            <span class="timerStylesFinished1">Nature</span>
             <span class="timerStylesFinished2"></span>
-            <span class="timerStylesFinished3"></span>
+            <span class="timerStylesFinished3">Science</span>
           </span>
         `;
 
@@ -61,7 +61,7 @@ const Timer = () => {
           const root = createRoot(iconContainer);
 
           root.render(
-             <FaGlassCheers    size={50} 
+             <GiNautilusShell     size={50} 
               className="reactIcon scale-x-[-1]"
             />
           );
