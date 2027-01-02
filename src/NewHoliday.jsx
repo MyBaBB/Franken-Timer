@@ -1,5 +1,6 @@
 // import { GiEvilMinion } from "react-icons/gi";
-import { PiHandPeaceThin } from "react-icons/pi";
+import { TiEqualsOutline } from "react-icons/ti";
+import { GiNautilusShell } from "react-icons/gi";
 import LookDoctor from "./assets/SoundEffects/LookDoctor.mp3";
 import "./NewHoliday.css";
 import "./TimerStyles.css";
@@ -15,7 +16,7 @@ const NewHoliday = () => {
 
 
       <div className="relative flex-row justify-center   ">
-<a
+       <a
             href="https://Mybabb.com"
             target="_blank"
             rel="noopener noreferrer"
@@ -32,19 +33,15 @@ const NewHoliday = () => {
                            "
             >
              
-              <div className="relative pl-[1rem]  xs:pr-4 md:pr-2 lg:pl-5 m-auto text-center  block text-[#f93509]   ">
-                  
-                
-
-                
-                     
-                        <u className="decoration-[#fae0b9cd]">New</u>&nbsp;
+              <div className="relative pl-[1rem]  xs:pr-4 md:pr-2 lg:pl-5 m-auto text-center  block text-[#fae0b9]   ">
+                      
+                        <u className="decoration-[olive] ">E</u>&nbsp;
                          <span className="inline-block text-[#fae0b9] text-lg sm:text-xl md:text-2xl lg:text-4xl ">
-                          <PiHandPeaceThin />
-                       </span>
+                          <TiEqualsOutline />
+                        </span>
                           &nbsp;
-                          <u className="decoration-[#fae0b9]">Year</u>
-                     
+                          <u className="decoration-[olive]">Day</u>
+                       
                  
                  
               </div>

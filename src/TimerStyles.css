@@ -1,5 +1,5 @@
 .timerStyles {
-  color: #fae0b9cd;
+  color: #fae0b9;
   font-size: clamp(.5rem, 1.5vw + 0.8rem, 1.3rem);
   letter-spacing: 2px;
   text-shadow: 1px 1px 0 black;
@@ -35,14 +35,17 @@
   letter-spacing: 0.15px;
   margin: auto;
   margin-bottom: 15px;
-  color: rgb(249, 53, 9);
+  color: #fae0b9;
  
 }
 
 .reactIcon {
   vertical-align: middle;
   display: inline-block;
-  color: cornsilk;    
+  margin-left: 1rem;   
+  margin-right: .75rem;
+
+
 
 }
 
@@ -62,7 +65,7 @@
 
 .timerStylesFinished1 {
 
-  color: rgb(249, 53, 9);
+  color: #fae0b9;
   font-style: italic;
   font-size: .55rem;
   letter-spacing: 2px;
@@ -70,11 +73,14 @@
   font-family: "MetalMania-Regular";
   letter-spacing: 3px;
   z-index: 50;
+  text-decoration:underline;
+  text-decoration-color: olive;
+
   
 }
 
 .timerStylesFinished2 {
-  color: rgb(249, 53, 9);
+  color: #fae0b9;
   font-style: bold;
   font-size: .55rem;
   letter-spacing: 2px;
@@ -84,7 +90,7 @@
   z-index: 50;
 }
 .timerStylesFinished3 {
-  color: rgb(249, 53, 9);
+  color: #fae0b9;
   font-style: italic;
   font-size: .55rem;
   letter-spacing: 2px;
@@ -92,6 +98,8 @@
   font-family: "MetalMania-Regular";
   margin-bottom: 15px;
   z-index: 50;
+  text-decoration:underline;
+  text-decoration-color: olive;
 }
 
 @media screen and (min-width: 320px) {
